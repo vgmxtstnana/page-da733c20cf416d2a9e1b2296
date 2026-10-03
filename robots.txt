@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-61e3e0e3ec.alcbc.cn/sitemap.xml
